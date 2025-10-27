@@ -1,16 +1,15 @@
 Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la estructura ‘TIPO: TAREA’ donde:
 
-**TIPO** será una de las siguientes conforme a la naturaleza de la tarea:
+* **TIPO** será una de las siguientes conforme a la naturaleza de la tarea:
    * FEAT: Para cada nueva funcionalidad que se tenga que realizar.
    * TEST: Tests que cubrirán las funcionalidades agregadas.
    * FIX: Para correcciones de errores de Issues previamente realizadas.
    * DOCS: Para tareas relacionadas con la documentación del proyecto.
 
 
-**TAREA** será una corta frase escrita en inglés con las siguientes directrices:
-* No usar signos al final del título.
-
-* Las descripciones deben estar bien desarrolladas y bien referenciadas con hipervínculos para que cualquier futuro miembro pueda ejecutarlas sin tener que recurrir a otros servicios. 
+* **TAREA** será una corta frase escrita en inglés con las siguientes directrices:
+   * No usar signos al final del título.
+   * Las descripciones deben estar bien desarrolladas y bien referenciadas con hipervínculos para que cualquier futuro miembro pueda ejecutarlas sin tener que recurrir a otros servicios. 
 
 <hr>
 Además, se hará uso de etiquetado para categorizar estas Issues y para asignarles prioridades y señalizar las estimaciones de carga de trabajo. Estas son:
