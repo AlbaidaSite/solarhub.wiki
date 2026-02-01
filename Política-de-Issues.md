@@ -1,9 +1,10 @@
-Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la estructura ‘TIPO: TAREA’ donde:
+Los títulos de las _Issues_ deberán estar escritas en mayúsculas y seguir la estructura ‘TIPO: TAREA’ donde:
 
 * **TIPO** será una de las siguientes conforme a la naturaleza de la tarea:
    * FEAT: Para cada nueva funcionalidad que se tenga que realizar.
    * TEST: Tests que cubrirán las funcionalidades agregadas.
    * FIX: Para correcciones de errores de Issues previamente realizadas.
+   * ENHA: Para mejoras a funcionalidades previamente realizadas.
    * DOCS: Para tareas relacionadas con la documentación del proyecto.
 
 
@@ -12,7 +13,7 @@ Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la es
    * Las descripciones deben estar bien desarrolladas y bien referenciadas con hipervínculos para que cualquier futuro miembro pueda ejecutarlas sin tener que recurrir a otros servicios. 
 
 <hr>
-A las issues se les asignará uno de los siguientes tipos de tarea:
+A las _Issues_ les asignará uno de los siguientes tipos de tarea:
 
    * **Feature ⇒** Se crea una nueva vista o funcionalidad
    * **Enhancement ⇒** Se aplica una mejora a un código existente
