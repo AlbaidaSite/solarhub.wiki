@@ -13,6 +13,7 @@ Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la es
 
 <hr>
 A las issues se les asignará uno de los siguientes tipos de tarea:
+
    * **Feature ⇒** Se crea una nueva vista o funcionalidad
    * **Enhancement ⇒** Se aplica una mejora a un código existente
    * **Fix ⇒** Se realiza un arreglo en código existente
