@@ -15,20 +15,21 @@ Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la es
 Además, se hará uso de etiquetado para categorizar estas Issues y para asignarles prioridades y señalizar las estimaciones de carga de trabajo. Estas son:
 
 * ### Para marcar el tipo de tarea:
-   * **feature ⇒** Se crea una nueva vista o funcionalidad
-   * **enhancement ⇒** Se aplica una mejora a un código existente
-   * **fix ⇒** Se realiza un arreglo en código existente
-   * **test ⇒** Involucra realizar tests, puede incluir arreglos
-   * **documentation ⇒** Involucra subida de documentación
+   * **Task: Feature ⇒** Se crea una nueva vista o funcionalidad
+   * **Task: Enhancement ⇒** Se aplica una mejora a un código existente
+   * **Task: Fix ⇒** Se realiza un arreglo en código existente
+   * **Task: Test ⇒** Involucra realizar tests, puede incluir arreglos
+   * **Task: Documentation ⇒** Involucra subida de documentación
 
 * ### Para marcar la carga de trabajo (de mayor a menor):
    * **Complexity: High 🔼**
    * **Complexity: Medium ▶️**
    * **Complexity: Low 🔽**
 
-* ### Para marcar la urgencia (de mayor a menor):
-   * **Priority: High ⚠️**
-   * **Priority: Medium**
-   * **Priority: Low**
+* ### Para indicar su prioridad (de mayor a menor):
+   * **Priority: 4-Critical⚠️**
+   * **Priority: 3-Necessary**
+   * **Priority: 2-Medium**
+   * **Priority: 1-Low**
 
-Las etiquetas de una Issue se podrán actualizar según se evalúe necesario.
+La prioridad de una _Issue_ irá cambiando según se avancen en otras _Issues_ de las que dependa esta. El resto de etiquetas podrán actualizarse según se evalúe necesario.
