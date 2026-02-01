@@ -7,19 +7,19 @@ Los títulos de las Issues deberán estar escritas en mayúsculas y seguir la es
    * DOCS: Para tareas relacionadas con la documentación del proyecto.
 
 
-* **TAREA** será una corta frase escrita en inglés con las siguientes directrices:
+* **TAREA** será una corta frase con las siguientes directrices:
    * No usar signos al final del título.
    * Las descripciones deben estar bien desarrolladas y bien referenciadas con hipervínculos para que cualquier futuro miembro pueda ejecutarlas sin tener que recurrir a otros servicios. 
 
 <hr>
-Además, se hará uso de etiquetado para categorizar estas Issues y para asignarles prioridades y señalizar las estimaciones de carga de trabajo. Estas son:
+A las issues se les asignará uno de los siguientes tipos de tarea:
+   * **Feature ⇒** Se crea una nueva vista o funcionalidad
+   * **Enhancement ⇒** Se aplica una mejora a un código existente
+   * **Fix ⇒** Se realiza un arreglo en código existente
+   * **Test ⇒** Involucra realizar tests, puede incluir arreglos
+   * **Documentation ⇒** Involucra subida de documentación
 
-* ### Para marcar el tipo de tarea:
-   * **Task: Feature ⇒** Se crea una nueva vista o funcionalidad
-   * **Task: Enhancement ⇒** Se aplica una mejora a un código existente
-   * **Task: Fix ⇒** Se realiza un arreglo en código existente
-   * **Task: Test ⇒** Involucra realizar tests, puede incluir arreglos
-   * **Task: Documentation ⇒** Involucra subida de documentación
+Además, se hará uso de etiquetado para asignarles prioridades y señalizar las estimaciones de carga de trabajo. Estas son:
 
 * ### Para marcar la carga de trabajo (de mayor a menor):
    * **Complexity: High 🔼**
