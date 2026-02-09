@@ -4,9 +4,8 @@ El proyecto se organizará de la siguiente manera:
 
 * **Rama de desarrollo (develop):** Integra nuevas funcionalidades antes de fusionarlas en main mediante un pull request. Sirve para pruebas e integración de contribuciones.
 
-* **Resto de ramas:** estas se crearán a partir de la rama develop y deberán estar escritas en minúsculas y seguir la estructura ‘tipo/issueId-título’ donde:
+* **Resto de ramas:** estas se crearán a partir de la rama develop y deberán estar escritas en minúsculas y seguir la estructura ‘tipo/título’ donde:
    * **tipo** será el tipo de la _Issue_ escrito en minúsuclas.
-   * **issueId** será el número de la _Issue_ a la que hace referencia.
    * **título** será un pequeños texto en inglés de no más de 5 palabras separadas por guiones _"-"_ que resuma el nombre de la _Issue_.
 
 <hr>
