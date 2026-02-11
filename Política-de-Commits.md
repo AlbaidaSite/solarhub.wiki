@@ -1,11 +1,12 @@
-Los mensajes de commit deberán ser descriptivos y concisos, incluyendo información relevante sobre los cambios realizados.
-La estructura del mensaje de commit está basada en el formato “Conventional Commits”, siendo ‘**TIPO**(**SCOPE**): **TAREA**’ donde:
+Los mensajes de commit deberán seguir el formato [“Conventional Commits”](https://www.conventionalcommits.org/en/v1.0.0/) e incluir mensajes descriptivos y concisos, incluyendo información relevante sobre los cambios realizados. La estructura será ‘**TIPO**(**SCOPE**): **TAREA**’ donde:
 
 * **TIPO** será una de las siguientes conforme a la naturaleza del commit:
-   * **feat:** para implementar nuevas funcionalidades.
-   * **fix:** para correcciones de errores.
-   * **docs:** para cambios en la documentación.
-   * **test:** para cuando se añadan o modifiquen tests.
+   * **feat:** introduce una nueva funcionalidad al código.
+   * **fix:** soluciona un bug o error en el código.
+   * **docs:** cambios o adiciones en la documentación.
+   * **test:** cambios o adiciones en tests.
+   * **style:** cambios que sea exclusivamente de estilos y diseño.
+   * **refactor:** destinado a la refactorización del código.
 
 
 * **SCOPE** será el ámbito al que pertenece esa _Issue_.
