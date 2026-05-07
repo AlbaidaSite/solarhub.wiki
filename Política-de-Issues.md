@@ -9,6 +9,7 @@ Los títulos de las _Issues_ deberán estar escritas en mayúsculas y seguir la 
 
 
 * **TAREA** será una corta frase con las siguientes directrices:
+   * Comenzar con mayúscula y capitalizar la primera letra de verbos sustantivos
    * No usar signos al final del título.
    * Las descripciones deben estar bien desarrolladas y bien referenciadas con hipervínculos para que cualquier futuro miembro pueda ejecutarlas sin tener que recurrir a otros servicios. 
 
